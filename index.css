@@ -1,0 +1,219 @@
+/* Styles généraux */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+/* Section Features */
+.features-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color:#EBD8C3;
+}
+
+.features-title {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    color: #4A2B14 /* couleur café */
+    letter-spacing: 2px;
+}
+
+/* Container des features */
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Chaque feature */
+.feature-item {
+    background-color: #EBD8C3;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Image wrapper pour rendre les images circulaires */
+.feature-image-wrapper {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 20px auto;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 4px solid #d4a373; /* contour décoratif */
+}
+
+.feature-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Titres et textes */
+.feature-item h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #4a2f1f;
+}
+
+.feature-item p {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #555;
+}
+
+
+/* ===================== STYLES GÉNÉRAUX ===================== */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #EBD8C3;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* ===================== CONTENEUR PRINCIPAL ===================== */
+.conteneur-page {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px;
+    background-color: #EBD8C3;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+
+
+/* ===================== SECTION GAUCHE ===================== */
+.section-gauche {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.contenu-gauche h1 {
+    font-size: 2rem;
+    color: #4a2f1f;
+    margin-bottom: 10px;
+}
+
+.sous-titre {
+    font-weight: bold;
+    color: #C97932;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.texte-corps {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.bouton-gauche {
+    background-color: #4a2f1f;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.bouton-gauche:hover {
+    background-color: #C97932;
+
+}
+/* ===================== IMAGE CAFÉ ===================== */
+.image-cafe {
+    flex: 1;
+    min-width: 300px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.image-cafe img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+/* ===================== SECTION DROITE ===================== */
+.section-droite {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.titre-droit-top {
+    color: #C97932;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.titre-droit-heure {
+    font-size: 1.8rem;
+    color: #4a2f1f;
+    margin-bottom: 15px;
+}
+
+.texte-droit-corps {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.bouton-droit {
+    background-color:#C97932;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.bouton-droit:hover {
+    background-color: #4a2f1f;
+}
+
+/* ===================== RESPONSIVE (MOBILE) ===================== */
+@media (max-width: 900px) {
+    .conteneur-page {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .section-gauche,
+    .section-droite,
+    .image-cafe {
+        padding: 10px;
+    }
+
+    .contenu-gauche h1,
+    .titre-droit-heure {
+        font-size: 1.6rem;
+    }
+
+    .texte-corps,
+    .texte-droit-corps {
+        font-size: 0.95rem;
+    }
+}
